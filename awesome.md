@@ -15,6 +15,7 @@ Contributions are welcome!
 * [Latest Data Science Interview Questions](https://www.interviewbit.com/data-science-interview-questions/) - Complete Interview Guide
 * [Daily Machine Learning Questions](https://today.bnomial.com/) - One machine learning question every day with answers, explanations, references.
 * [Data Science Interview Questions Answers](https://github.com/youssefHosni/Data-Science-Interview-Questions-Answers) - Another awesome repo with comprehensive Data Science QnA.
+* [pandas interview questions with model answers](https://upcairn.com/skills/pandas) - 20 questions from easy to extra hard, each with a model answer, plus a free 3-question practice drill that scores your answers, no sign-up.
 
 ### Questions
 
