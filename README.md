@@ -30,6 +30,7 @@ Do you want to talk about data? Join [DataTalks.Club](https://DataTalks.Club)
 The `contrib` folder contains contributed interview questions:
 
 * Probability: [contrib/probability.md](contrib/probability.md)
+* SQL retention: [contrib/sql-day-7-retention.md](contrib/sql-day-7-retention.md)
 * Add your questions here!
 
 ## Other useful things
