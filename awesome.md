@@ -17,7 +17,6 @@ Contributions are welcome!
 * [Data Science Interview Questions Answers](https://github.com/youssefHosni/Data-Science-Interview-Questions-Answers) - Another awesome repo with comprehensive Data Science QnA.
 * [2026 Tech Interview Questions](https://github.com/hilinkjob/2026-Tech-Interview-Questions) - Daily-updated North America interview questions for Data Science & Analytics, ML, SWE and PM roles, with company, round and a short summary for each question.
 
-
 ### Questions
 
 * [The toughest data science interview](https://www.linkedin.com/posts/agrigorev_datascience-machinelearning-ml-activity-6630138658219409409-bTWh) - a post on LinkedIn
